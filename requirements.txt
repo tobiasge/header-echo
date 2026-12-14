@@ -1,2 +1,2 @@
-fastapi==0.165.1
+fastapi==0.167.0
 granian[uvloop]==2.8.10
